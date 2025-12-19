@@ -1,0 +1,36 @@
+# Password Generator (Rust)
+
+This is a simple command-line password generator written in Rust.
+
+## Features
+- Generates random secure passwords
+- Lightweight and fast
+- Written in Rust
+- Linux binaries included
+
+## Binaries
+- x86_64 Linux: `bin/password_generator-x86_64`
+- aarch64 Linux: `bin/password_generator-aarch64`
+
+## How to Run
+
+### On Linux x86_64
+```bash
+chmod +x password_generator-x86_64
+./password_generator-x86_64
+```
+
+### On Linux ARM64 (aarch64)
+```bash
+chmod +x password_generator-aarch64
+./password_generator-aarch64
+```
+
+## Build from Source
+```bash
+cargo build --release
+```
+
+
+## Website
+Website files are available in the `website/` folder.
