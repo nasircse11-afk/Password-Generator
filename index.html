@@ -3,18 +3,179 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Password Generator</title>
+    <title>Password Generator CLI</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(120deg, #1e1e2f, #2b2b45);
+            color: #eaeaea;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 15px;
+            background: #12121c;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+        }
+
+        header h1 {
+            font-size: 2.6em;
+            color: #4dd0e1;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #b0bec5;
+            font-size: 1.1em;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 25px;
+            background: #1c1c2b;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+        }
+
+        h2 {
+            color: #ffb74d;
+            border-bottom: 2px solid #ffb74d;
+            padding-bottom: 6px;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #81c784;
+            margin-top: 20px;
+        }
+
+        p, li {
+            color: #cfd8dc;
+            font-size: 1.05em;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .code-box {
+            background: #0f172a;
+            padding: 12px 15px;
+            border-radius: 8px;
+            font-family: monospace;
+            color: #90caf9;
+            margin: 10px 0;
+            display: inline-block;
+        }
+
+        button {
+            padding: 10px 18px;
+            margin-right: 10px;
+            margin-top: 10px;
+            background: #4dd0e1;
+            border: none;
+            border-radius: 6px;
+            color: #0f172a;
+            font-size: 0.95em;
+            cursor: pointer;
+            transition: transform 0.2s ease, background 0.3s ease;
+        }
+
+        button:hover {
+            background: #26c6da;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9em;
+            color: #9fa8da;
+            margin-top: 40px;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Password Generator</h1>
-    <p>This is a simple Rust-based password generator that creates secure random passwords.</p>
-    <h2>How to use:</h2>
-    <ol>
-        <li>Download the binary for your system.</li>
-        <li>Run it from the command line:</li>
-        <pre><code>./password_generator 16</code></pre>
-        <li>The above example generates a password of 16 characters.</li>
-    </ol>
-    <p><a href="https://github.com/YOUR_GITHUB_USERNAME/password_generator">View on GitHub</a></p>
+
+<header>
+    <h1>Password Generator CLI</h1>
+    <p>A fast, secure, and lightweight command-line password generator built with Rust</p>
+</header>
+
+<section>
+    <h2>Project Overview</h2>
+    <p>
+        Password Generator CLI is a terminal-based utility designed to create strong and
+        customizable passwords instantly. It helps developers and users generate secure
+        passwords without relying on online tools.
+    </p>
+    <p>
+        The tool supports different password lengths and character combinations,
+        making it ideal for daily development and security tasks.
+    </p>
+</section>
+
+<section>
+    <h2>How the Application Works</h2>
+
+    <h3>Architecture</h3>
+    <ul>
+        <li>The application is written in <b>Rust</b> for performance and memory safety.</li>
+        <li>Command-line arguments are handled using a structured argument parser.</li>
+        <li>Random password generation uses cryptographically secure methods.</li>
+    </ul>
+
+    <h3>Execution Flow</h3>
+    <ul>
+        <li>User provides options such as password length and character types.</li>
+        <li>The program processes the input and validates constraints.</li>
+        <li>A secure password is generated and printed to the terminal.</li>
+    </ul>
+
+    <h3>Example Usage</h3>
+    <div class="code-box">./password_generator --length 16</div><br>
+    <div class="code-box">./password_generator --length 20 --symbols</div>
+</section>
+
+<section>
+    <h2>Why Use This Tool?</h2>
+    <ul>
+        <li>Offline password generation for better security</li>
+        <li>Fast and lightweight CLI interface</li>
+        <li>Open-source and easy to extend</li>
+        <li>Perfect for developers and system administrators</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Links</h2>
+    <button onclick="window.open('https://github.com/nasircse11-afk/Password-Generator')">
+        GitHub Repository
+    </button>
+
+    <button onclick="window.open('https://nasircse11-afk.github.io/Password-Generator')">
+        Official Website
+    </button>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>
+        For support or suggestions, contact:
+        <a href="mailto:nasircse11@gmail.com" style="color:#4dd0e1;">
+            nasircse11@gmail.com
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>&copy; 2025 · Password Generator CLI · Created by Nasir Uddin</p>
+</footer>
+
 </body>
 </html>
